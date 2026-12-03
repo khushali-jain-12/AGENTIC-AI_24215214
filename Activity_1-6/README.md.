@@ -1,1 +1,145 @@
+Agentic AI Practical – Activities 1 to 6
 
+Project Overview
+
+The Student Performance Agent is an AI-powered assistant developed using Python and the Groq API. It helps students analyse their academic performance by calculating average marks, identifying their weakest subject, calculating percentages, and generating performance reports.
+
+The project demonstrates how Agentic AI can understand natural-language queries, select appropriate functions, execute them, and provide meaningful responses.
+
+Objectives
+
+* To understand how to connect an AI application with an API.
+* To develop a real-world AI agent using Python.
+* To implement function calling using the OpenAI Python SDK and Groq API.
+* To integrate native Python functions with Semantic Kernel.
+* To test the agent using different inputs and scenarios.
+* To understand the working and limitations of AI agents.
+
+Technologies Used
+
+* Python: Used to implement the agent and perform calculations.
+* Google Colab: Used as the development and execution environment.
+* Groq API: Provides access to large language models.
+* OpenAI Python SDK: Used to connect with the Groq API through its OpenAI-compatible interface.
+* Semantic Kernel: Used to organise and integrate native and semantic functions.
+* JSON Schema: Used to define function parameters and their expected structure.
+
+Agent Functionalities
+
+The Student Performance Agent provides the following functionalities:
+
+1. Calculate Mean
+
+Calculates the average marks obtained by a student across different subjects.
+
+2. Identify Weakest Subject
+
+Analyses the marks and identifies the subject in which the student has scored the lowest.
+
+3. Calculate Percentage
+
+Calculates the student’s overall percentage based on the marks provided.
+
+4. Generate Performance Report
+
+Interprets the calculated results and generates a meaningful report about the student’s academic performance.
+
+Implementation Activities
+
+Activity 1: Create Your Free API Connection
+
+In this activity, a free API key was generated using the Groq Console. The OpenAI Python library was installed in Google Colab, and the Groq API was configured using its OpenAI-compatible interface.
+
+A simple test request was executed to verify that the API connection was working successfully.
+
+Activity 2: Build a Real-World AI Agent
+
+A Student Performance Agent was selected as the real-world application. The agent was designed to analyse student marks and perform basic academic calculations.
+
+Python functions were created to calculate the mean, identify the weakest subject, and calculate the percentage.
+
+Activity 3: Implement Function Calling
+
+Function calling was implemented using the Groq API and OpenAI Python SDK.
+
+Three native Python functions were defined with their respective JSON schemas. The agent accepts natural-language queries, identifies the appropriate function, executes it, and uses the returned result to generate a response.
+
+Input validation and exception handling were also included to handle invalid or missing numerical values.
+
+Activity 4: Semantic Kernel Integration
+
+Semantic Kernel was integrated to organise the agent’s functionalities.
+
+A Kernel instance was created, and the three native Python functions were registered as a plugin. These functions were executed using kernel.invoke().
+
+A semantic function was also introduced to interpret numerical results and generate a meaningful student performance report.
+
+Activity 5: Challenge Your Agent
+
+The agent was tested using different types of queries to evaluate its performance and reliability.
+
+Testing included single-function queries, multiple-function queries, invalid numerical inputs, missing information, and queries outside the agent’s functionality.
+
+These tests helped identify possible errors and areas where the agent could be improved.
+
+Activity 6: Critical Thinking and Reflection
+
+This activity focused on understanding the working of the developed AI agent.
+
+It explored the differences between conventional chatbots and AI agents, how LLMs select functions, the role of Python in function execution, and the advantages of Semantic Kernel.
+
+It also examined the limitations of free API services and possible improvements in the agent’s reliability.
+
+System Architecture
+
+The Student Performance Agent follows a simple workflow.
+
+The user provides a natural-language query containing student marks or requesting a particular analysis. The LLM interprets the query and identifies the appropriate function.
+
+The selected Python function is executed, and the calculated result is returned to the agent. Semantic Kernel can then coordinate the native functions and semantic function to interpret the results.
+
+Finally, the agent generates a meaningful response for the user.
+
+Sample Output
+
+For example, when a student provides the following marks:
+
+Python: 85
+Statistics: 65
+Machine Learning: 90
+
+The agent calculates the average marks as 80 and identifies Statistics as the weakest subject with 65 marks.
+
+It can then generate a short performance report based on these results.
+
+Testing and Evaluation
+
+The agent was evaluated using different test scenarios to check its functionality.
+
+The testing process focused on checking calculation accuracy, handling multiple requests, identifying invalid inputs, managing missing information, and responding appropriately to unrelated queries.
+
+The observations and actual execution screenshots are included in the project repository.
+
+Limitations
+
+The agent depends on the availability of the Groq API and its supported models. Free API services may have usage restrictions, rate limits, and model availability changes.
+
+The accuracy of the agent also depends on the correctness of the input data and the selection of appropriate functions.
+
+Future Improvements
+
+The project can be improved by adding more academic analysis features, such as grade prediction, subject-wise performance comparison, personalised study recommendations, and graphical performance visualisation.
+
+A web-based interface and database integration could also be introduced to make the agent more interactive and useful for students.
+
+Learning Outcomes
+
+Through this project, I gained practical experience in connecting Python applications with APIs, developing AI agents, implementing function calling, defining JSON schemas, and integrating Semantic Kernel.
+
+I also learned how LLMs interact with external functions, how native and semantic functions work together, and why validation and testing are important when developing reliable AI applications.
+
+Conclusion
+
+The Student Performance Agent demonstrates the practical implementation of Agentic AI concepts through a real-world academic application.
+
+The project helped me understand how an LLM can interpret user queries, select appropriate tools, execute Python functions, and generate meaningful responses. It also provided hands-on experience with Groq API integration, function calling, and Semantic Kernel.
