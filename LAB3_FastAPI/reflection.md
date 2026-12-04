@@ -1,4 +1,4 @@
-# Reflection (edit this in your own words before submitting)
+# Reflection
 
 **1. Why did you select this application?**
 I chose student performance analysis because it is data I understand as a student, and it
