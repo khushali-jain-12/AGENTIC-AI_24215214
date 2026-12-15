@@ -1,0 +1,34 @@
+
+--- Test 1: single function ---
+[{"student_id":101,"name":"Aarav","math":85,"science":78.0,"english":92.0},{"student_id":102,"name":"Diya","math":67,"sc ...
+
+--- Test 2: full chain ---
+[Step 1] data.load_data -> [{"student_id":101,"name":"Aarav","math":85,"science":78.0,"english":92.0},{"student_id":1...
+[Step 2] data.clean_data -> [{"student_id":101,"name":"Aarav","math":85.0,"science":78.0,"english":92.0},{"student_id"...
+[Step 3] analysis.calculate_marks -> [{"student_id":101,"name":"Aarav","math":85.0,"science":78.0,"english":92.0,"average":85.0...
+[Step 4] report.generate_summary -> === STUDENT PERFORMANCE REPORT === Students analysed : 8 Class average     : 68.67 Top per...
+
+=== STUDENT PERFORMANCE REPORT ===
+Students analysed : 8
+Class average     : 68.67
+Top performer     : Meera (95.0)
+Lowest performer  : Vihaan (37.33)
+
+Subject averages:
+  Math    : 65.14
+  Science : 70.86
+  English : 70.00
+
+Category distribution:
+  Good: 3
+  Excellent: 2
+  Needs Improvement: 2
+  Average: 1
+
+--- Test 3: error handling (bad file) ---
+Function failed. Error type: ValueError.
+Something went wrong in function invocation. During function invocation: 'data-load_data'. Error description: 'File not found: data/missing.csv'
+Caught: Chain failed at step 1 (data.load_data): Error occurred while invoking function: 'data-load_data'
+
+--- Test 4: error handling (empty input) ---
+Caught: initial_input must not be empty
