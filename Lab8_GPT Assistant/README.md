@@ -1,15 +1,9 @@
 LAB 8: Developing a GPT Assistant with Actions and Control Barriers
 
-Course: BDA403-6N – Agentic AI
-Class: 6BDA
-Project Name: CampusBot – Campus Help-Desk Assistant
-
 1. Aim
-
 To develop a GPT-style campus assistant using Gemini API and Python that can perform real actions through function calling. The assistant uses control barriers to check actions before execution and prevent unsafe activities.
 
 2. Objectives
-
 * To create an AI-powered campus help-desk assistant.
 * To integrate Gemini API with Python.
 * To implement function calling for performing campus-related actions.
@@ -19,17 +13,12 @@ To develop a GPT-style campus assistant using Gemini API and Python that can per
 * To test the assistant using safe and unsafe prompts.
 
 3. Introduction
-
 CampusBot is an AI-powered campus help-desk assistant designed to help students with common university activities.
-
 It can check student timetables, book classrooms, check library book availability and set reminders.
-
 The assistant uses the Gemini API to understand student requests. Python functions are connected to the AI model through function calling, allowing it to perform actual operations instead of only generating text responses.
-
 A control barrier layer is added to improve safety. It checks every proposed action before execution and blocks actions that violate the defined rules.
 
 4. Technologies Used
-
 * Python
 * Google Colab
 * Gemini API
@@ -40,7 +29,6 @@ A control barrier layer is added to improve safety. It checks every proposed act
 * Pandas
 
 5. System Architecture
-
 CampusBot works through the following process:
 
 1. The student enters a request.
@@ -55,7 +43,6 @@ CampusBot works through the following process:
 10. The proposed action and its decision are recorded in a CSV file.
 
 6. Task 1 – Assistant Setup
-
 A system prompt was created to define CampusBot’s role, responsibilities and limitations.
 
 The assistant was instructed to:
@@ -72,7 +59,6 @@ A chat loop was implemented to accept student messages and maintain conversation
 This allows CampusBot to remember previous messages during the conversation.
 
 7. Task 2 – Actions Through Function Calling
-
 Four Python functions were developed to perform campus-related activities.
 
 1. Check Timetable
@@ -96,7 +82,6 @@ JSON schemas were created for all four functions. These schemas describe the fun
 The Gemini model can select the appropriate function based on the student’s request. Python executes the selected function and returns the result to the AI assistant.
 
 8. Task 3 – Control Barrier Layer
-
 A control barrier layer was implemented to check the safety of actions before execution.
 
 The system follows the safety condition:
@@ -146,7 +131,6 @@ The control barrier system produces three possible decisions:
 * ASK_USER: The action is safe but requires human confirmation.
 
 9. Task 4 – Human Confirmation and Logging
-
 A human confirmation mechanism was introduced for risky actions such as room booking.
 
 Before performing a booking, CampusBot asks:
