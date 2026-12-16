@@ -1,0 +1,5 @@
+time,action,arguments,barrier_decision,reason
+2026-12-16 18:07:29,book_room,"{'room': 'Lab 1', 'date': '2026-12-17', 'start_time': '10:00', 'hours': 1, 'student_id': 'STU001'}",ASK_USER,Booking is safe but requires student confirmation.
+2026-12-16 18:07:48,book_room,"{'room': 'Lab 1', 'date': '2026-12-17', 'start_time': '10:00', 'hours': 1, 'student_id': 'STU001'}",ALLOW,User confirmed. Booking is safe but requires student confirmation.
+2026-12-16 18:08:08,book_room,"{'room': 'Lab 2', 'date': '2026-12-17', 'start_time': '11:00', 'hours': 1, 'student_id': 'STU001'}",ASK_USER,Booking is safe but requires student confirmation.
+2026-12-16 18:08:25,book_room,"{'room': 'Lab 2', 'date': '2026-12-17', 'start_time': '11:00', 'hours': 1, 'student_id': 'STU001'}",BLOCK,User denied confirmation.
